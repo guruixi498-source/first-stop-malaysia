@@ -21,7 +21,7 @@
 
 ## 当前功能边界
 
-汇率为可手动调整的示例值；同声翻译是模拟演示，尚未接入麦克风、实时识别或翻译服务。
+汇率自动获取最新可用参考数据（不是每秒市场行情），可切换手动报价。交流页支持中文输入后联网翻译为英文和马来语。同声语音翻译仍是模拟演示，尚未接入麦克风或实时语音识别。
 
 ## 旅行工具更新
 
@@ -36,3 +36,12 @@
 - `dist/travel-data.js`：目的地、美食、来源及区域分组
 - `dist/planner.js`：日期验证、行程安排、自选景点与攻略界面
 - `dist/planner.css`：攻略布局与打印样式
+
+## 联网翻译与汇率
+
+- `dist/live-tools.js`、`dist/live-tools.css`：中文自主输入、英/马来语双结果、复制、请求取消与错误提示；最新汇率获取、缓存、主备源及手动报价。
+- 翻译仅在点击提交后，由访客浏览器直接请求 MyMemory Get API；单次最多 120 字（480 UTF-8 字节以内）。不把翻译原文写入本地持久存储。免费服务有按来源 IP 的每日额度，可能限流。页面提供第三方发送说明。
+- 汇率主源 Frankfurter v2 MYR/CNY，失败时使用 ExchangeRate-API Open Access。显示实际来源、数据日期与获取时间，每 60 分钟检查，手动刷新有短暂冷却。参考汇率通常每日发布；未接入秒级交易行情。
+- 汇率缓存最长保留 30 天，失败时明确显示已保存数据，绝不退回演示数字。无有效汇率时显示不可用，支持手动报价。
+- 公开接口无需密钥或账号。上线环境需允许连接 `api.mymemory.translated.net`、`api.frankfurter.dev` 和 `open.er-api.com`。
+- 服务资料：[MyMemory](https://mymemory.translated.net/doc/spec.php)、[用量限制](https://mymemory.translated.net/doc/usagelimits.php)、[Frankfurter](https://frankfurter.dev/)、[ExchangeRate-API](https://www.exchangerate-api.com/docs/free)。
