@@ -1,5 +1,22 @@
 # 初到大马 · First Stop Malaysia
 
+## 产品案例速览 / Product snapshot
+
+**目标用户：** 首次前往马来西亚的中国游客。
+
+**问题假设：** 行前准备、当地沟通、汇率与行程安排分散在不同工具中，增加首次旅行的决策成本；这一假设仍需用户研究验证。
+
+**体验路径：** 按旅行阶段查看指南 → 选择城市与景点 → 填写日期生成初步攻略 → 用短句翻译与参考汇率辅助出行 → 保存选择并打印。
+
+**产品取舍：** 用片区与建议时长编排行程，保留编辑内容来源；翻译与汇率依赖外部接口，并提供错误、缓存与手动处理状态。路线不是实时导航，生成结果仍需核实。
+
+**技术落地：** 原生 HTML/CSS/JavaScript、浏览器本地保存、可打印攻略和外部 API 集成。代码入口与发布方式见下文。
+
+**下一步验证（计划）：** 首次访客能否在不求助的情况下完成一份攻略；观察日期输入错误、未安排景点提示理解率及打印完成率。暂无已验证的用户规模或商业结果。
+
+**English:** A first-trip guide for Chinese visitors to Malaysia, connecting preparation, destination selection, itinerary drafting and language/currency tools. Planning uses editorial durations and area grouping, not live transport or inventory data.
+
+
 面向中国游客的马来西亚初次旅行指南。
 
 在线网站：https://first-stop-malaysia-riri.guruixi498.chatgpt.site/
