@@ -1,5 +1,13 @@
 # 初到大马 · First Stop Malaysia
 
+[在线体验](https://first-stop-malaysia-riri.guruixi498.chatgpt.site/) · [Ruixi 的作品集](https://github.com/guruixi498-source)
+
+## 创作背景 / Origin
+
+参加线下旅游 AI 讨论会时，通过 **vibe coding 在十分钟内完成初版产品原型**，把“首次来马来西亚的游客需要什么”转化为可体验的旅行指南。后续继续扩充行程规划、翻译和汇率等功能；十分钟指初版原型，不代表当前全部功能的累计开发时间。
+
+Created as an initial product prototype in **under ten minutes through vibe coding during an in-person travel AI discussion meetup**. It was subsequently expanded with itinerary planning, translation and currency tools; the ten-minute timeframe refers to the first prototype.
+
 ## 产品案例速览 / Product snapshot
 
 **目标用户：** 首次前往马来西亚的中国游客。
